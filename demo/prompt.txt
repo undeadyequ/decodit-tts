@@ -1,0 +1,31 @@
+
+THe demo/audio_org folder consists of 7 sub-folders (6 models and 1 reference), where each of the folder include multiple speech samples. 
+I need copy the speech samples named "*_ref3_syn4.wav" and "*_ref0_syn3.wav" from "demo/audio_org/*/" to "demo/audio/*/"
+
+
+
+Now, in the "Prosody Preservation over 5 Emotions" table in @index.html. I need to replace the speech samples with format of 
+"audio/emotion/[emo_name]/[model_name].wav" to "audio/[model_name]/spk0019_[emo_name]_ref3_syn4.wav". For example:
+"audio/emotion/neutral/styletts2.wav" to "audio/styletts2/spk0019_neutral_ref3_syn4.wav"
+
+
+here are six columns representing six models, add a new column at the first column, which named as "reference". 
+
+Now, in the "Speaker Identity Control" table in @index.html. I need to do the three things
+1. replace "audio/speaker/spk1/[emo_name]/[model_name].wav" to "audio/[model_name]/spk0013_[emo_name]_ref0_syn3.wav". 
+and replace "audio/speaker/spk2/[emo_name]/[model_name].wav" to "audio/[model_name]/spk0019_[emo_name]_ref0_syn3.wav". 
+2. Remove spk3 row
+2. add a new column at the first column, which named as "reference", And, correspondancely, add audio sample with "model_name" = "reference"
+
+
+
+In the "Prosody Preservation over 5 Emotions" table in @index.html. There are only one table of speech samples synthesized by six models with speaker=0019.
+1. let`s add another table of speech samples synthesized which has same format with the current table with speaker=0013. The samples should be "audio/[model_name]/spk0013_[emo_name]_ref3_syn4.wav".
+2. To distinguish the two tables, add table name above of each tables: Speaker = 0019 (table 1), and Speaker = 0013 (table 2)
+
+
+In the "Scaling factor Control of Prosodic Style" table in @index.html. Let us replace the speech samples with format of 
+"audio/strength/[emo_name]/gamma_0.5.wav" to "audio/decodit_gamma05/spk0019_[emo_name]_ref0_syn3.wav".
+"audio/strength/[emo_name]/gamma_2.wav" to "audio/decodit_gamma2/spk0019_[emo_name]_ref0_syn3.wav".
+"audio/strength/[emo_name]/gamma_1.wav" to "audio/decodit/spk0019_[emo_name]_ref0_syn3.wav".
+"audio/strength/[emo_name]/reference.wav" to "audio/reference/spk0019_[emo_name]_ref0_syn3.wav".
